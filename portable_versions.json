@@ -1,6 +1,13 @@
 {
-  "latest": "1.7.11",
+  "latest": "1.7.12",
   "versions": {
+    "1.7.12": {
+      "zip": "Zoomii-v1.7.12-portable-win64.zip",
+      "folder": "releases/v1.7.12",
+      "size": 414798290,
+      "sha256": "71c749776abefa65a3ae22d7e7cb6bbb5b6d694ba8d2e9a572561a7e5cfde7b6",
+      "parts": 16
+    },
     "1.7.11": {
       "zip": "AutoClickerPro-v1.7.11-portable-win64.zip",
       "folder": "releases/v1.7.11",

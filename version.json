@@ -1,73 +1,88 @@
 {
- "version": "1.7.11",
- "changelog": "Everything reacts at once now. A scan no longer grinds through a slow deep check in the middle of scanning: when the quick look cannot settle a spot, that deep check happens in the background where it belongs, so scanning stays fast and even. The button detector also warms up when the app opens, so the very first scan is already at full speed. A button that appears is found within a moment, and the moment one button is done the app is ready for the next - no more five to ten second pauses at the start, between buttons, or after a long quiet stretch.",
- "size": 332456275,
- "sha256": "3e0a5b9196e100c438a91af9aa7f476fbffe50458be400ba260a4fc515cbc764",
+ "version": "1.7.12",
+ "changelog": "The app is Zoomii everywhere now. The window, the tray, the exe file and the portable package all carry the Zoomii name. Settings from the old name are carried over on first run, and the update path from v1.7.11 stays working.",
+ "size": 414798290,
+ "sha256": "71c749776abefa65a3ae22d7e7cb6bbb5b6d694ba8d2e9a572561a7e5cfde7b6",
  "githubParts": [
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part01",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part01",
    "size": 26214400,
-   "sha256": "d8d002ac4f703dc853ee13e0892282145bfa7bbdbab2971cf50d266990f868c2"
+   "sha256": "375e63cf3293aed137acc86fc6afd0be9e63eb9fbcd467ba3314a0a13bc62221"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part02",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part02",
    "size": 26214400,
-   "sha256": "db66df21c37449d9e462c496f40ddc1c5e0621620b794d265c950577126a541b"
+   "sha256": "e83d668fdb6e23a76a0e99b1779556eb3c9fe8274ccf3c29b7a259aa14980e3e"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part03",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part03",
    "size": 26214400,
-   "sha256": "a3dcea84f2ab285f36ee101f889a74f26fdc9c7bb03d468d83fa25554241eb2a"
+   "sha256": "d68544202690ba8e35989af5c4a545d040f459e28109d353a906773aff0f21e0"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part04",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part04",
    "size": 26214400,
-   "sha256": "a3bf47e49343c3a4a677c7f1aa9bbec17d544e39312daf8ae7b17d7f6ceceb1d"
+   "sha256": "e70d1788b83b6bd9d6f6ffd396be8ddc213edcc81db8cc21db0e2576185478fe"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part05",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part05",
    "size": 26214400,
-   "sha256": "2d38255fc02815925d3afd435115b477b74505733e80c60c0857addf04b833fe"
+   "sha256": "5feebbf54206d59d3ec8fa1931be883665fd79fd12f4d6fea0217cf05f4d76d7"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part06",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part06",
    "size": 26214400,
-   "sha256": "c66454a9967afbbc79a4f0672d91db58752ede118fe871c3761969a5fae1d120"
+   "sha256": "a015697086987dd27364ce164a202c696242d2b319640d4ed0d63478c4570f03"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part07",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part07",
    "size": 26214400,
-   "sha256": "2ff14703d8d91be6afd7934ed5453eee8ce55d8e7a87ef3707420eb1ce36110c"
+   "sha256": "1ecd5b6e52f58042a28f8306a4f085236ad1a11e44cca90c3644e410474697f3"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part08",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part08",
    "size": 26214400,
-   "sha256": "9df3d706129536c92312756d54ba1da9e1a01dced7cc87435fc11f14b21d229e"
+   "sha256": "8798a367665f2e6718e73943746832c0823fa683ce20ca00e15b36cd4d27eea8"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part09",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part09",
    "size": 26214400,
-   "sha256": "2fabf2d5a128f272c6e80fe894c8dc3ea8c6707fe9bdfffedd4b276f4a2746c9"
+   "sha256": "676c50f6fc484a1f8f9fe9bbc6a4078e20537a3c06cdfca20f2ab5d1c224a061"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part10",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part10",
    "size": 26214400,
-   "sha256": "4b2028170519b7c218a59817bd9d267af20d7ee902c979985079b55c18ca9065"
+   "sha256": "7e5f43dd283084874903cf90906b8228cde31759069d60348a1d4b834ea133ba"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part11",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part11",
    "size": 26214400,
-   "sha256": "328c996f62b926260a7a1e16e976cc56111802e925c20d62ccd8f264221f8b57"
+   "sha256": "95914c2796980b22f51537720deb449f9f9183782a24925d54c352d0fc8b0636"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part12",
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part12",
    "size": 26214400,
-   "sha256": "43b1bee0f33af98d2b77d5398df0dacee6f22a73f0ff38cf38976e2c8d0f054a"
+   "sha256": "0b7a251ff65db1c481fb3725cce8a68c8951fe2be563978f0dbee4f1e0f17e67"
   },
   {
-   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.11/AutoClickerPro-v1.7.11-portable-win64.zip.part13",
-   "size": 17883475,
-   "sha256": "8acb81b911c95ddc595359b8724276ccc95e089801ddeea993e124f28e2bfe2d"
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part13",
+   "size": 26214400,
+   "sha256": "17c4dc3a6b4c8432dd0546da701b77e6c2fd7dbc7cf8e945d4d1af2b35d1f249"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part14",
+   "size": 26214400,
+   "sha256": "10407d6426fa8414eccad2793de374f1e89ac63db9f58af343f7673bc274a048"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part15",
+   "size": 26214400,
+   "sha256": "bdc66e757bcf257f904300767c9c4edeab221a54240dd9c812c10e781e327293"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/MuzammilAhmed171/auto-clicker-updates/main/releases/v1.7.12/Zoomii-v1.7.12-portable-win64.zip.part16",
+   "size": 21582290,
+   "sha256": "c33bcfeb752f27a4bc4bb01eba2ee9c558d1a94ca0a9c1aec3cc4d96dc21ea92"
   }
  ]
 }

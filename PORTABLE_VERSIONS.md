@@ -1,12 +1,19 @@
 # Zoomii Auto Clicker Pro portable versions
 
-Latest version is 1.7.11. Old versions are also kept here on GitHub so any old version can be downloaded again.
+Latest version is 1.7.12. Old versions are also kept here on GitHub so any old version can be downloaded again.
 
 Each version folder has the portable zip in parts. Download all parts of one version, join them in order to make the zip file, then extract the zip and run the app.
 
 Windows join example for one version folder: copy /b AutoClickerPro-v1.7.11-portable-win64.zip.part01+AutoClickerPro-v1.7.11-portable-win64.zip.part02+AutoClickerPro-v1.7.11-portable-win64.zip.part03 AutoClickerPro-v1.7.11-portable-win64.zip
 
 Add every part of that version in the same order. After joining, check the size and sha256 from the list below.
+
+## v1.7.12
+Folder: https://github.com/MuzammilAhmed171/auto-clicker-updates/tree/main/releases/v1.7.12
+Zip file: Zoomii-v1.7.12-portable-win64.zip
+Size: 414798290 bytes (395.6 MB)
+Parts: 16
+sha256: 71c749776abefa65a3ae22d7e7cb6bbb5b6d694ba8d2e9a572561a7e5cfde7b6
 
 ## v1.7.11
 Folder: https://github.com/MuzammilAhmed171/auto-clicker-updates/tree/main/releases/v1.7.11
